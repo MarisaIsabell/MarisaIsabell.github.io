@@ -972,6 +972,11 @@ footer a:hover {
   color: #2e7d32;
 }
 
+.pub-badge--first {
+  background: #fde7ef;
+  color: var(--accent);
+}
+
 /* ============================================
    RESPONSIVE — INNER PAGES
    ============================================ */

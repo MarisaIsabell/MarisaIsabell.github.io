@@ -81,6 +81,16 @@
     return "n.d.";
   }
 
+  function isFirstAuthor(pub) {
+    // True when the first listed author is Marisa (Keller or maiden name Metzger).
+    // Computed here rather than stored in publications.json so it survives Zotero re-exports.
+    const first = pub.author && pub.author[0];
+    if (!first) return false;
+    const family = (first.family || first.literal || "").trim();
+    const given = (first.given || "").trim();
+    return /^(Keller|Metzger)$/.test(family) && /^M/.test(given);
+  }
+
   function getType(pub) {
     if (pub.type === "thesis") return "thesis";
     if (!pub.publicationTitle && !pub["container-title"]) return "preprint";
@@ -100,7 +110,8 @@
         title: pub.title || "",
         journal: pub["container-title"] || pub.publicationTitle || pub.publisher || "Preprint",
         doi: pub.DOI || "",
-        type: getType(pub)
+        type: getType(pub),
+        firstAuthor: isFirstAuthor(pub)
       }));
 
       normalized.sort((a, b) => b.year.localeCompare(a.year));
@@ -138,6 +149,11 @@
               badge = `<span class="pub-badge pub-badge--preprint">Preprint</span>`;
             } else if (pub.type === "thesis") {
               badge = `<span class="pub-badge pub-badge--thesis">Thesis</span>`;
+            }
+
+            // Skip the tag on the thesis: a sole-author thesis is first-authored by definition.
+            if (pub.firstAuthor && pub.type !== "thesis") {
+              badge += ` <span class="pub-badge pub-badge--first">First author</span>`;
             }
 
             entry.innerHTML = `

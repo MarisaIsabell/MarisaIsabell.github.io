@@ -903,6 +903,185 @@
 		}
 	},
 	{
+		"id": "http://zotero.org/users/6749987/items/VP9GU9XU",
+		"type": "article-journal",
+		"abstract": "Impaired gut barrier function may lead to progression of liver fibrosis in people with alcohol-related liver disease. The postbiotic ReFerm® can lower gut barrier permeability and may thereby  reduce fibrosis formation. Here, we report the results from an open-labelled, single centre randomized controlled trial where 56 patients with advanced, compensated, alcohol-related liver disease were assigned 1:1 to receive either ReFerm® (n = 28) or standard nutritional support (Fresubin®, n = 28) for 24 weeks. The primary outcome was a ≥ 10% reduction of the fibrosis formation marker alpha-smooth muscle actin in liver biopsies, assessed by a blinded pathologist using automated digital imaging analysis. Paired liver biopsies meeting quality criteria for the primary outcome were available for 40 participants (ReFerm®, n = 21 and Fresubin®, n = 19). This reduction was observed in 29% of patients receiving ReFerm®, compared to 14% with Fresubin® (OR = 2.40; 95% CI 0.63 to 9.16; p = 0.200). No treatment-related serious adverse events occurred. Our findings suggest that ReFerm® may reduce liver fibrosis by enhancing gut barrier function, potentially preventing the progression of alcohol-related liver disease.",
+		"container-title": "Nature Communications",
+		"DOI": "10.1038/s41467-025-60755-9",
+		"ISSN": "2041-1723",
+		"issue": "1",
+		"journalAbbreviation": "Nat Commun",
+		"language": "en",
+		"license": "2025 The Author(s)",
+		"page": "5969",
+		"publisher": "Nature Publishing Group",
+		"source": "www.nature.com",
+		"title": "The postbiotic ReFerm® versus standard nutritional support in advanced alcohol-related liver disease (GALA-POSTBIO): a randomized controlled phase 2 trial",
+		"title-short": "The postbiotic ReFerm® versus standard nutritional support in advanced alcohol-related liver disease (GALA-POSTBIO)",
+		"URL": "https://www.nature.com/articles/s41467-025-60755-9",
+		"volume": "16",
+		"author": [
+			{
+				"family": "Hansen",
+				"given": "Johanne K."
+			},
+			{
+				"family": "Israelsen",
+				"given": "Mads"
+			},
+			{
+				"family": "Nishijima",
+				"given": "Suguru"
+			},
+			{
+				"family": "Stinson",
+				"given": "Sara E."
+			},
+			{
+				"family": "Andersen",
+				"given": "Peter"
+			},
+			{
+				"family": "Johansen",
+				"given": "Stine"
+			},
+			{
+				"family": "Hansen",
+				"given": "Camilla D."
+			},
+			{
+				"family": "Brol",
+				"given": "Maximilian Joseph"
+			},
+			{
+				"family": "Klein",
+				"given": "Sabine"
+			},
+			{
+				"family": "Schierwagen",
+				"given": "Robert"
+			},
+			{
+				"family": "Uschner",
+				"given": "Frank Erhard"
+			},
+			{
+				"family": "Sulek",
+				"given": "Karolina"
+			},
+			{
+				"family": "Villesen",
+				"given": "Ida F."
+			},
+			{
+				"family": "Lindvig",
+				"given": "Katrine P."
+			},
+			{
+				"family": "Thorhauge",
+				"given": "Katrine H."
+			},
+			{
+				"family": "Torp",
+				"given": "Nikolaj"
+			},
+			{
+				"family": "Jensen",
+				"given": "Jane M."
+			},
+			{
+				"family": "Keller",
+				"given": "Marisa Isabell"
+			},
+			{
+				"family": "Jensen",
+				"given": "Gitte H."
+			},
+			{
+				"family": "Detlefsen",
+				"given": "Sönke"
+			},
+			{
+				"family": "Leeming",
+				"given": "Diana J."
+			},
+			{
+				"family": "Stankevic",
+				"given": "Evelina"
+			},
+			{
+				"family": "Suvitaival",
+				"given": "Tommi"
+			},
+			{
+				"family": "Zawadzki",
+				"given": "Andressa"
+			},
+			{
+				"family": "Kuhn",
+				"given": "Michael"
+			},
+			{
+				"family": "Jensen",
+				"given": "Lars Juhl"
+			},
+			{
+				"family": "Karsdal",
+				"given": "Morten"
+			},
+			{
+				"family": "Trebicka",
+				"given": "Jonel"
+			},
+			{
+				"family": "Israelsen",
+				"given": "Hans"
+			},
+			{
+				"family": "Legido-Quigley",
+				"given": "Cristina"
+			},
+			{
+				"family": "Bork",
+				"given": "Peer"
+			},
+			{
+				"family": "Arumugam",
+				"given": "Manimozhiyan"
+			},
+			{
+				"family": "Hansen",
+				"given": "Torben"
+			},
+			{
+				"family": "Thiele",
+				"given": "Maja"
+			},
+			{
+				"family": "Krag",
+				"given": "Aleksander"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					2
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					1
+				]
+			]
+		}
+	},
+	{
 		"id": "http://zotero.org/users/6749987/items/LHDQLPF7",
 		"type": "article-journal",
 		"abstract": "Introduction\nAs portal hypertension progresses in cirrhosis, bacterial translocation across a compromised gut barrier leads to endotoxemia, systemic inflammation and immune dysfunction. Gut phages play a key role in these processes by influencing bacteria-host interactions. This study explores the role of the human gut virome in acutely decompensated cirrhosis (AD) and acute-on-chronic liver failure (ACLF).\nMethods\nThe fecal virome was longitudinally assessed by metagenomic sequencing in two independent cohorts: 93 patients (292 samples) with AD or ACLF from the PREDICT study, and 94 patients (94 samples) with decompensated cirrhosis undergoing transjugular intrahepatic portosystemic shunt surgery (TIPS) collected in tertiary care setting. Beside descriptive analysis, phages were grouped according to their predicted bacterial host and lifestyle and associated to clinical parameters.\nResults\nPhage alpha-diversity was higher in ACLF patients and correlated with ACLF severity. In the absence of ACLF, the phageome was dominated by virulent phages, but in ACLF temperate phages became more prevalent. Genus-level analysis showed phageomes were highly patient-specific. Lactococcus A phages were the only phage-host group predicting ACLF development (OR = 14; Fisher test p = 0.0129). Enterococcus B phages (OR = 14.7; p = 0.0015; adj. p = 0.037) and their bacterial hosts (OR = 2.8; p = 0.020) were significantly more prevalent in cases of proven systemic bacterial infection. The presence of both phage families was linked to increased 90-day mortality rates.\nConclusion\nACLF is characterized by increased fecal virome diversity and a shift from virulent toward temperate phages at disease onset. Our study links Lactococcus A phages to ACLF development, and Enterococcus B phages to bacterial infection, while both are associated with increased 90-day mortality.\nClinical trial number\nNCT03056612\nImpact and implications\nThe human gut virome is a poorly investigated part of the human gut microbiome, especially in the context of decompensated cirrhosis and ACLF. This study identified two phages groups (Lactococcus A phages and Enterococcus B phages) with particular prognostic value. In the future, virome analysis of fecal samples could be useful for patient stratification in clinical practice.",
@@ -1004,183 +1183,6 @@
 					"2025",
 					10,
 					10
-				]
-			]
-		}
-	},
-	{
-		"id": "http://zotero.org/users/6749987/items/MUKCDF5Z",
-		"type": "article",
-		"abstract": "Background Enterotypes describe human fecal microbiomes grouped by similarity into clusters of microbial community composition, often associated with disease, medications, diet, and lifestyle. Numbers and determinants of enterotypes have been derived by diverse frameworks and applied to cohorts that often lack diversity or inter-cohort comparability.\nResults To overcome these limitations, we selected 16,772 fecal metagenomes collected from 38 countries to revisit the enterotypes using state-of-the-art fuzzy clustering and found robust clustering regardless of underlying taxonomy, consistent with previous findings. Quantifying the strength of enterotype classifications enriched the enterotype landscape, also reflecting some continuity of microbial compositions. As the classification strength was associated with the patient’s health status, we established an “Enterotype Dysbiosis Score” (EDS) as a latent covariate for various diseases.\nConclusion This global study confirms the enterotypes, reveals a dysbiosis signal within the enterotype landscape, and enables robust classification of metagenomes with an online “Enterotyper” tool, allowing reproducible analysis in future studies.\n<img class=\"highwire-fragment fragment-image\" alt=\"Figure\" src=\"https://www.biorxiv.org/content/biorxiv/early/2025/09/23/2024.08.13.607711/F1.medium.gif\" width=\"440\" height=\"173\"/>Download figureOpen in new tab",
-		"DOI": "10.1101/2024.08.13.607711",
-		"language": "en",
-		"license": "© 2025, Posted by Cold Spring Harbor Laboratory. This pre-print is available under a Creative Commons License (Attribution 4.0 International), CC BY 4.0, as described at http://creativecommons.org/licenses/by/4.0/",
-		"note": "ISSN: 2692-8205\npage: 2024.08.13.607711\nsection: New Results",
-		"publisher": "bioRxiv",
-		"source": "bioRxiv",
-		"title": "Refined Enterotyping Reveals Dysbiosis in Global Fecal Metagenomes",
-		"URL": "https://www.biorxiv.org/content/10.1101/2024.08.13.607711v3",
-		"author": [
-			{
-				"family": "Keller",
-				"given": "Marisa Isabell"
-			},
-			{
-				"family": "Nishijima",
-				"given": "Suguru"
-			},
-			{
-				"family": "Podlesny",
-				"given": "Daniel"
-			},
-			{
-				"family": "Kim",
-				"given": "Chan Yeong"
-			},
-			{
-				"family": "Robbani",
-				"given": "Shahriyar Mahdi"
-			},
-			{
-				"family": "Schudoma",
-				"given": "Christian"
-			},
-			{
-				"family": "Fullam",
-				"given": "Anthony"
-			},
-			{
-				"family": "Schiller",
-				"given": "Jonas"
-			},
-			{
-				"family": "Letunic",
-				"given": "Ivica"
-			},
-			{
-				"family": "Akanni",
-				"given": "Wasiu"
-			},
-			{
-				"family": "Orakov",
-				"given": "Askarbek"
-			},
-			{
-				"family": "Schmidt",
-				"given": "Thomas Sebastian"
-			},
-			{
-				"family": "Marotta",
-				"given": "Federico"
-			},
-			{
-				"family": "Telzerow",
-				"given": "Anja"
-			},
-			{
-				"family": "Hazenbrink",
-				"given": "Diënty HM"
-			},
-			{
-				"family": "Hercog",
-				"given": "Rajna"
-			},
-			{
-				"family": "Kandels",
-				"given": "Stefanie"
-			},
-			{
-				"family": "Schierwagen",
-				"given": "Robert"
-			},
-			{
-				"family": "Klein",
-				"given": "Sabine"
-			},
-			{
-				"family": "Brol",
-				"given": "Maximilian Joseph"
-			},
-			{
-				"family": "Gu",
-				"given": "Wenyi"
-			},
-			{
-				"family": "Uschner",
-				"given": "Frank Erhard"
-			},
-			{
-				"family": "Papp",
-				"given": "Maria"
-			},
-			{
-				"family": "Laleman",
-				"given": "Wim"
-			},
-			{
-				"family": "Shawcross",
-				"given": "Debbie"
-			},
-			{
-				"family": "Conraad",
-				"given": "Minneke J."
-			},
-			{
-				"family": "Jalan",
-				"given": "Rajiv"
-			},
-			{
-				"family": "Thorhauge",
-				"given": "Katrine Holtz"
-			},
-			{
-				"family": "Johansen",
-				"given": "Stine"
-			},
-			{
-				"family": "Thiele",
-				"given": "Maja"
-			},
-			{
-				"family": "Krag",
-				"given": "Aleksander"
-			},
-			{
-				"family": "Trebicka",
-				"given": "Jonel"
-			},
-			{
-				"family": "Kuhn",
-				"given": "Michael"
-			},
-			{
-				"family": "Rossum",
-				"given": "Thea Van"
-			},
-			{
-				"family": "Bork",
-				"given": "Peer"
-			},
-			{
-				"family": "Consortium",
-				"given": "the MICROB-PREDICT"
-			}
-		],
-		"accessed": {
-			"date-parts": [
-				[
-					"2025",
-					11,
-					28
-				]
-			]
-		},
-		"issued": {
-			"date-parts": [
-				[
-					"2025",
-					9,
-					23
 				]
 			]
 		}
@@ -1788,6 +1790,425 @@
 					"2026",
 					5,
 					21
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/6749987/items/8HQXGQ3D",
+		"type": "article",
+		"abstract": "Metaproteomics analyses require protein sequence databases, yet the microbial proteins present in complex communities are not known in advance. Searching reference catalogs containing hundreds of millions of candidate sequences reduces identification sensitivity, while generating sample-specific databases through metagenomic sequencing adds time and cost. We introduce FastaLake, a computational workflow that uses full-length de novo peptide predictions by AlphaNovo to retrieve complete proteins from broad sequence resources and selects compact databases for conventional searching. In a defined eight-member community, FastaLake approached reference-search peptide yields without knowing its members. Using public sequence catalogs, FastaLake identified about as many peptides as matched metagenomic databases in two stool cohorts and 20–35% more in intestinal fluid at the same nominal 1% peptide false discovery rate. The resulting proteomes reveal personal functional profiles that persist across intestinal regions despite differences in leading species between intestinal fluid and stool. DNA, RNA and protein profiles agreed on broad differences between patients but only weakly on individual functions. All 726 acquisition-specific databases were smaller than the human reference proteome. Compact databases allowed non-specific searches of all 347 CapScan acquisitions, revealing histidine enrichment at peptide C termini in intestinal fluid. FastaLake enables metaproteomics analysis without matched metagenomic sequencing by constructing search databases from sequence resources and de novo peptide sequencing.",
+		"DOI": "10.64898/2026.10.08.757395",
+		"language": "en",
+		"license": "© 2026, Posted by openRxiv. This pre-print is available under a Creative Commons License (Attribution-NonCommercial-NoDerivs 4.0 International), CC BY-NC-ND 4.0, as described at http://creativecommons.org/licenses/by-nc-nd/4.0/",
+		"note": "ISSN: 2692-8205\npage: 2026.10.08.757395\nsection: New Results",
+		"publisher": "bioRxiv",
+		"source": "bioRxiv",
+		"title": "FastaLake selects compact metaproteomic databases from large sequence reservoirs by de novo peptide lookup",
+		"URL": "https://www.biorxiv.org/content/10.64898/2026.10.08.757395v1",
+		"author": [
+			{
+				"family": "Treit",
+				"given": "Peter V."
+			},
+			{
+				"family": "Rosenberger",
+				"given": "Florian A."
+			},
+			{
+				"family": "Hartout",
+				"given": "Philip"
+			},
+			{
+				"family": "Lebedev",
+				"given": "Mikhail"
+			},
+			{
+				"family": "Xiao",
+				"given": "Jinqiu"
+			},
+			{
+				"family": "Zwiebel",
+				"given": "Maximilian"
+			},
+			{
+				"family": "Geyer",
+				"given": "Philipp E."
+			},
+			{
+				"family": "Sinha",
+				"given": "Ankit"
+			},
+			{
+				"family": "Wallmann",
+				"given": "Georg"
+			},
+			{
+				"family": "Brennsteiner",
+				"given": "Vincenth"
+			},
+			{
+				"family": "Korff",
+				"given": "Kathrin"
+			},
+			{
+				"family": "Rodriguez",
+				"given": "Edwin H."
+			},
+			{
+				"family": "Zeng",
+				"given": "Wen-Feng"
+			},
+			{
+				"family": "Strauss",
+				"given": "Maximilian T."
+			},
+			{
+				"family": "Keller",
+				"given": "Marisa I."
+			},
+			{
+				"family": "Kuhn",
+				"given": "Michael"
+			},
+			{
+				"family": "Trebicka",
+				"given": "Jonel"
+			},
+			{
+				"family": "Junot",
+				"given": "Christophe"
+			},
+			{
+				"family": "Arumugam",
+				"given": "Mani"
+			},
+			{
+				"family": "Grembi",
+				"given": "Jessica A."
+			},
+			{
+				"family": "Shalon",
+				"given": "Dari"
+			},
+			{
+				"family": "Huang",
+				"given": "Kerwyn Casey"
+			},
+			{
+				"family": "Borgwardt",
+				"given": "Karsten"
+			},
+			{
+				"family": "Müller-Reif",
+				"given": "Johannes B."
+			},
+			{
+				"family": "Mann",
+				"given": "Matthias"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					10,
+					19
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					10,
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/6749987/items/GU47GPGN",
+		"type": "article-journal",
+		"abstract": "Background: Recent evidence suggests that gut microbiome plays a role in the development of pancreatic ductal adenocarcinoma (PDAC) and influences treatment response. However, the association of tumor location and preoperative biliary stenting (PBS) with gut microbial composition and diversity remains poorly understood. Methods: Preoperative stool specimens were prospectively collected from patients with PDAC undergoing surgery between March 2020 and July 2021 at the Department of Surgery, Heidelberg University Hospital, Germany. Whole-genome shotgun metagenomic sequencing was performed. Microbial diversity was assessed using the Shannon index and Bray–Curtis dissimilarity with principal coordinates analysis. Results: A total of 63 preoperative stool samples were analyzed from 40 patients with pancreatic head (63.5%) and 23 with body/tail tumors (36.5%). Baseline characteristics were comparable between groups. Microbial community composition differed significantly between tumor locations (Bray–Curtis, p = 0.005), with enrichment of Ruminococcus bromii in body/tail tumors. Among patients with pancreatic head tumors, PBS was associated with reduced alpha diversity (Shannon index, p = 0.04) and depletion of taxa including Eubacteriales and Clostridiales taxa, and members of the genera Raoultella and Prevotella. PBS was associated with a higher rate of major complications > 3a according to the Clavien–Dindo classification (28.6% vs. 3.8%; p = 0.04). Conclusions: PBS was associated with reduced microbial diversity and distinct taxonomic alterations of the gut microbiome. These findings suggest that biliary stenting is associated with microbiome alterations that may be relevant for perioperative risk stratification and warrant further investigation.",
+		"container-title": "Cancers",
+		"DOI": "10.3390/cancers18162617",
+		"ISSN": "2072-6694",
+		"issue": "16",
+		"language": "en",
+		"license": "https://creativecommons.org/licenses/by/3.0/",
+		"page": "2617",
+		"publisher": "Multidisciplinary Digital Publishing Institute",
+		"source": "www.mdpi.com",
+		"title": "Tumor Location and Preoperative Biliary Stenting Shape Gut Microbiome Diversity in Pancreatic Cancer",
+		"URL": "https://www.mdpi.com/2072-6694/18/16/2617",
+		"volume": "18",
+		"author": [
+			{
+				"family": "Cathomas",
+				"given": "Marionna"
+			},
+			{
+				"family": "Fortunato",
+				"given": "Franco"
+			},
+			{
+				"family": "Zamir",
+				"given": "Eli"
+			},
+			{
+				"family": "Keller",
+				"given": "Marisa Isabell"
+			},
+			{
+				"family": "Gobin",
+				"given": "Toohina"
+			},
+			{
+				"family": "Jötten",
+				"given": "Laila"
+			},
+			{
+				"family": "Gauer",
+				"given": "Elias"
+			},
+			{
+				"family": "Heckler",
+				"given": "Max"
+			},
+			{
+				"family": "Kong",
+				"given": "Bo"
+			},
+			{
+				"family": "Gaiser",
+				"given": "Rogier Aäron"
+			},
+			{
+				"family": "Rompen",
+				"given": "Ingmar F."
+			},
+			{
+				"family": "Harnoss",
+				"given": "Jonathan M."
+			},
+			{
+				"family": "Schmidt",
+				"given": "Sabine"
+			},
+			{
+				"family": "Kuhn",
+				"given": "Michael"
+			},
+			{
+				"family": "Elinav",
+				"given": "Eran"
+			},
+			{
+				"family": "Bork",
+				"given": "Peer"
+			},
+			{
+				"family": "Michalski",
+				"given": "Christoph W."
+			},
+			{
+				"family": "Hank",
+				"given": "Thomas"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					4
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/6749987/items/JE6J2P4Q",
+		"type": "article-journal",
+		"abstract": "Enterotypes describe human fecal microbiomes grouped by similarity into clusters of microbial community composition, often associated with disease, medications, diet, and lifestyle. Numbers and determinants of enterotypes have been derived by diverse frameworks and applied to cohorts that often lack diversity or intercohort comparability.",
+		"container-title": "Microbiome",
+		"DOI": "10.1186/s40168-026-02531-5",
+		"ISSN": "2049-2618",
+		"issue": "1",
+		"journalAbbreviation": "Microbiome",
+		"language": "en",
+		"source": "Springer Link",
+		"title": "Refined enterotyping reveals dysbiosis in global fecal metagenomes",
+		"URL": "https://doi.org/10.1186/s40168-026-02531-5",
+		"volume": "14",
+		"author": [
+			{
+				"family": "Keller",
+				"given": "Marisa Isabell"
+			},
+			{
+				"family": "Nishijima",
+				"given": "Suguru"
+			},
+			{
+				"family": "Podlesny",
+				"given": "Daniel"
+			},
+			{
+				"family": "Kim",
+				"given": "Chan Yeong"
+			},
+			{
+				"family": "Robbani",
+				"given": "Shahriyar Mahdi"
+			},
+			{
+				"family": "Schudoma",
+				"given": "Christian"
+			},
+			{
+				"family": "Fullam",
+				"given": "Anthony"
+			},
+			{
+				"family": "Schiller",
+				"given": "Jonas"
+			},
+			{
+				"family": "Letunic",
+				"given": "Ivica"
+			},
+			{
+				"family": "Akanni",
+				"given": "Wasiu"
+			},
+			{
+				"family": "Orakov",
+				"given": "Askarbek"
+			},
+			{
+				"family": "Schmidt",
+				"given": "Thomas S. B."
+			},
+			{
+				"family": "Marotta",
+				"given": "Federico"
+			},
+			{
+				"family": "Telzerow",
+				"given": "Anja"
+			},
+			{
+				"family": "Hazenbrink",
+				"given": "Diënty H. M."
+			},
+			{
+				"family": "Hercog",
+				"given": "Rajna"
+			},
+			{
+				"family": "Kandels",
+				"given": "Stefanie"
+			},
+			{
+				"family": "Schierwagen",
+				"given": "Robert"
+			},
+			{
+				"family": "Klein",
+				"given": "Sabine"
+			},
+			{
+				"family": "Brol",
+				"given": "Maximilian Joseph"
+			},
+			{
+				"family": "Gu",
+				"given": "Wenyi"
+			},
+			{
+				"family": "Uschner",
+				"given": "Frank Erhard"
+			},
+			{
+				"family": "Papp",
+				"given": "Maria"
+			},
+			{
+				"family": "Laleman",
+				"given": "Wim"
+			},
+			{
+				"family": "Shawcross",
+				"given": "Debbie"
+			},
+			{
+				"family": "Conraad",
+				"given": "Minneke J."
+			},
+			{
+				"family": "Jalan",
+				"given": "Rajiv"
+			},
+			{
+				"family": "Thorhauge",
+				"given": "Katrine Holtz"
+			},
+			{
+				"family": "Johansen",
+				"given": "Stine"
+			},
+			{
+				"family": "Thiele",
+				"given": "Maja"
+			},
+			{
+				"family": "Krag",
+				"given": "Aleksander"
+			},
+			{
+				"family": "Trebicka",
+				"given": "Jonel"
+			},
+			{
+				"family": "Kuhn",
+				"given": "Michael"
+			},
+			{
+				"family": "Van Rossum",
+				"given": "Thea"
+			},
+			{
+				"family": "Bork",
+				"given": "Peer"
+			},
+			{
+				"literal": "MICROB-PREDICT consortium"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					12,
+					7
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					11,
+					30
 				]
 			]
 		}
