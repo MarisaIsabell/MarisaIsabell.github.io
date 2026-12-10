@@ -66,8 +66,56 @@
       <div class="inner-content">
         <h2>Human gut microbiome, enterotypes, and dysbiosis</h2>
         <p>
-          During my doctoral research, I studied global fecal metagenomes to refine
-          enterotype concepts and investigate microbial dysbiosis across human cohorts.
+          The main project of my PhD revisited the concept of enterotypes using
+          16,772 human fecal metagenomes. We refined the enterotypes with fuzzy
+          clustering and introduced the Enterotype Dysbiosis Score (EDS), which
+          measures microbiome health independently of the host's disease status.
+          This lets us study how enterotypes and dysbiosis relate to diet,
+          antibiotic use, disease diagnosis, and prognosis.
+        </p>
+        <p>
+          Our online <a href="https://enterotype.embl.de" target="_blank" rel="noopener noreferrer">Enterotyper</a>
+          classifies new metagenomes into enterotypes and estimates their dysbiosis.
+          Precomputed predictions for 38,929 adult fecal samples are available through the
+          <a href="https://doi.org/10.1093/nar/gkaf1118" target="_blank" rel="noopener noreferrer">metalog database</a>.
+        </p>
+        <p>
+          Already as a preprint, the work has been used by other research groups.
+          Some highlights:
+        </p>
+        <ul class="highlight-list">
+          <li>
+            Behrendt-Møller et al. used the Enterotype Dysbiosis Score to measure gut
+            dysbiosis in women with infertility or recurrent pregnancy loss. Higher gut
+            dysbiosis was linked to lower pregnancy rates and a longer time to live birth,
+            whereas vaginal dysbiosis was not.
+            (<a href="https://www.thelancet.com/journals/lanogw/article/PIIS3050-5038(26)00213-X/fulltext" target="_blank" rel="noopener noreferrer">The Lancet Obstetrics, Gynaecology, &amp; Women's Health</a>)
+          </li>
+          <li>
+            Nikolaidis et al. found that patients with primary sclerosing cholangitis (PSC)
+            are more likely to fall into the Bacteroides/Phocaeicola enterotype, and that
+            patients with PSC and primary biliary cholangitis (PBC) have higher dysbiosis scores.
+            (<a href="https://doi.org/10.1080/19490976.2026.2655793" target="_blank" rel="noopener noreferrer">Gut Microbes</a>)
+          </li>
+          <li>
+            Camargo et al. found that viral community clusters correspond to a
+            two-enterotype model predicted with the Enterotyper, and that phage clades
+            previously described as highly abundant were generally depleted in
+            ET2-like (Prevotella) communities.
+            (<a href="https://doi.org/10.1101/2025.11.01.686033" target="_blank" rel="noopener noreferrer">bioRxiv preprint</a>)
+          </li>
+          <li>
+            Azouz et al. used the Enterotyper to characterise the gut microbiota of 21
+            Tunisian individuals
+            (<a href="https://doi.org/10.1093/femsle/fnag095" target="_blank" rel="noopener noreferrer">FEMS Microbiology Letters</a>),
+            and Chang et al. to predict enterotypes in 122 Taiwanese individuals with and
+            without colorectal cancer
+            (<a href="https://doi.org/10.64898/2026.03.20.713264" target="_blank" rel="noopener noreferrer">bioRxiv preprint</a>).
+            In both cases, the Enterotyper provided a reference framework for smaller cohorts.
+          </li>
+        </ul>
+        <p>
+          <a href="https://doi.org/10.1186/s40168-026-02531-5" class="link-arrow" target="_blank" rel="noopener noreferrer">Read the paper in Microbiome →</a>
         </p>
       </div>
     </section>
@@ -115,15 +163,6 @@
   updateNav();
 </script>
   
-  <script>
-  const nav = document.querySelector('.site-nav');
-  const hero = document.querySelector('.page-hero');
-  function updateNav() {
-    nav.classList.toggle('site-nav--scrolled', window.scrollY >= hero.offsetHeight);
-  }
-  window.addEventListener('scroll', updateNav, { passive: true });
-  updateNav();
-</script>
  <script>
   const toggle = document.querySelector('.nav-toggle');
   const navLinks = document.querySelector('.nav-links');
