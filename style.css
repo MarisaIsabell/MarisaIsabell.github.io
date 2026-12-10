@@ -1052,6 +1052,47 @@ footer a:hover {
   color: #2e7d32;
 }
 
+.pub-badge--article {
+  background: #eef2f7;
+  color: #3d5a80;
+}
+
+.pub-badge--review {
+  background: #f1ebf8;
+  color: #6a3d9a;
+}
+
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 40px;
+}
+
+.pub-filter {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--background);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pub-filter:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pub-filter--active,
+.pub-filter--active:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
 .pub-badge--first {
   background: #fde7ef;
   color: var(--accent);
