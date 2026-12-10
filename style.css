@@ -856,8 +856,25 @@ footer a:hover {
   margin-bottom: 0;
 }
 
+/* Graphical abstracts: small thumbnail floated beside the text, click to enlarge */
+.inner-content:has(> .research-figure) {
+  display: flow-root;
+}
+
 .research-figure {
-  margin: 24px 0 28px;
+  float: right;
+  width: 45%;
+  max-width: 340px;
+  margin: 6px 0 16px 28px;
+}
+
+@media (max-width: 700px) {
+  .research-figure {
+    float: none;
+    width: 100%;
+    max-width: none;
+    margin: 20px 0 24px;
+  }
 }
 
 .research-figure img {
