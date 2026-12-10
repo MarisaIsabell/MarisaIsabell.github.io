@@ -919,9 +919,10 @@ footer a:hover {
   text-decoration: underline;
 }
 
-/* Inner pages: text links always visible in accent pink */
+/* Text links (inner pages + About on home): always visible in accent pink */
 .inner-content p a,
-.inner-content li a {
+.inner-content li a,
+.about-text p a {
   color: var(--accent);
   font-weight: 500;
   text-decoration: underline;
@@ -931,7 +932,8 @@ footer a:hover {
 }
 
 .inner-content p a:hover,
-.inner-content li a:hover {
+.inner-content li a:hover,
+.about-text p a:hover {
   color: var(--accent-hover);
   text-decoration-color: currentColor;
 }
