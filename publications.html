@@ -81,6 +81,15 @@
     return "n.d.";
   }
 
+  function getDateKey(pub) {
+    // Sortable YYYYMMDD number from issued.date-parts; a missing month/day counts as 0,
+    // so items with only a year sort to the end of their year.
+    const dp = pub.issued && pub.issued["date-parts"] && pub.issued["date-parts"][0];
+    if (!dp) return 0;
+    const [y, m, d] = dp.map(n => parseInt(n, 10) || 0);
+    return y * 10000 + (m || 0) * 100 + (d || 0);
+  }
+
   function isFirstAuthor(pub) {
     // True when the first listed author is Marisa (Keller or maiden name Metzger).
     // Computed here rather than stored in publications.json so it survives Zotero re-exports.
@@ -106,6 +115,7 @@
 
       const normalized = publications.map(pub => ({
         year: getYear(pub),
+        dateKey: getDateKey(pub),
         authors: formatAuthors(pub.author),
         title: pub.title || "",
         journal: pub["container-title"] || pub.publicationTitle || pub.publisher || "Preprint",
@@ -114,7 +124,8 @@
         firstAuthor: isFirstAuthor(pub)
       }));
 
-      normalized.sort((a, b) => b.year.localeCompare(a.year));
+      // Newest first, by full issued date (not Zotero collection order)
+      normalized.sort((a, b) => b.dateKey - a.dateKey);
 
       const grouped = normalized.reduce((acc, pub) => {
         if (!acc[pub.year]) acc[pub.year] = [];
