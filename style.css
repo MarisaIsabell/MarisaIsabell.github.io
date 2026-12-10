@@ -902,6 +902,35 @@ footer a:hover {
   text-decoration: underline;
 }
 
+/* Inner pages: text links always visible in accent pink */
+.inner-content p a,
+.inner-content li a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.inner-content p a:hover,
+.inner-content li a:hover {
+  color: var(--accent-hover);
+  text-decoration-color: currentColor;
+}
+
+/* "Read the paper →" links keep the arrow style */
+.inner-content a.link-arrow {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.inner-content a.link-arrow:hover {
+  color: var(--accent-hover);
+  text-decoration: none;
+}
+
 /* CV page: short hero (no background image) */
 .page-hero--short {
   height: 28vh;
